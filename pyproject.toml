@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0","wheel"]
+
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filo"
+version = "0.1.0"
+description = "Herramienta CLI para limpieza de archivos"
+readme = "README.md"
+authors = [{ name = "P. Alejandro Soto", email = "pasoto@gmail.com" }]
+license = { text = "MIT" }
+requires-python = ">=3.13.7"
+dependencies = ["typer>=0.25.1"]
+
+[project.scripts]
+filo = "filo.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
