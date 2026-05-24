@@ -2,7 +2,7 @@ from pathlib import Path
 
 
 AUDIO_EXTENSIONS = {".mp3", ".wav", ".flac"}
-VIDEO_EXTENSIONS = {".mp4", ".mkv", ".avi"}
+VIDEO_EXTENSIONS = {".mp4", ".mkv", ".avi", ".mpg"}
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".gif"}
 
 
